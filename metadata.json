@@ -1,0 +1,8 @@
+{
+  "name": "Android Smart GUI Testing Platform",
+  "description": "A comprehensive automated Android GUI testing suite featuring Static/Dynamic analysis, Hybrid RL (Actor-Critic + DDQN) exploration, and GA-based test prioritization based on the Imran Thesis workflow.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
